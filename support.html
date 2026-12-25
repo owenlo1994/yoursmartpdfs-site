@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support | 技術支援 — YourSmartPdfs | TapWise.hk</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f2f4f8;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: rgba(15, 23, 42, 0.08);
+      --accent: #1a56db;
+      --badge-bg: rgba(26, 86, 219, 0.1);
+      --badge-text: #1a56db;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0d14;
+        --card: #141923;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: rgba(255, 255, 255, 0.09);
+        --accent: #3b82f6;
+        --badge-bg: rgba(59, 130, 246, 0.18);
+        --badge-text: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 28px 16px 60px;
+    }
+    main { max-width: 780px; margin: 0 auto; }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.12rem; }
+    p, li { font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 12px 0;
+    }
+    details:first-of-type { border-top: none; padding-top: 4px; }
+    summary { font-weight: 600; cursor: pointer; }
+    details p { color: var(--muted); margin: 8px 0 0; }
+    footer { margin-top: 28px; text-align: center; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="brand">TapWise.hk · Support</span>
+    <h1>技術支援 / Support — YourSmartPdfs</h1>
+    <p class="meta">需要協助、功能建議或問題回報？我們很樂意為您提供支援。</p>
+
+    <section>
+      <h2>聯絡開發團隊 / Contact TapWise.hk</h2>
+      <ul>
+        <li><strong>Developer / Publisher：</strong>TapWise.hk</li>
+        <li><strong>Email：</strong><a href="mailto:tapwise.hk@gmail.com">tapwise.hk@gmail.com</a></li>
+        <li><strong>Phone：</strong>+852 53310894</li>
+        <li><strong>Response time：</strong>一般於 1–2 個工作天內回覆 (Within 1–2 business days)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>常見問題 / FAQ</h2>
+      <details>
+        <summary>如何切換閱讀器的上下捲動、左右轉頁與 3D 翻頁？</summary>
+        <p>打開任何電子書（EPUB / TXT / MD）或 PDF 後，輕按畫面中央顯示工具列，在底部「捲動 / 轉頁 / 翻頁」分段按鈕（或電子書的 Aa 外觀選單）即可一鍵切換，系統會自動記住你的偏好。</p>
+      </details>
+      <details>
+        <summary>我的文件會被上傳到雲端嗎？</summary>
+        <p>不會。YourSmartPdfs 所有 PDF 合併、壓縮、簽署、加密及掃描工作均在您的裝置本機執行，檔案絕不會離開您的 iPhone 或 iPad。</p>
+      </details>
+      <details>
+        <summary>忘記私密保險箱 PIN 碼怎麼辦？</summary>
+        <p>您可前往「設定 → 私密保險箱 PIN 碼 → 重設」，即可清除舊 PIN 並重新設定新密碼。</p>
+      </details>
+      <details>
+        <summary>How do I scan documents or QR codes?</summary>
+        <p>Open the <strong>Scan</strong> tab and tap <em>Scan Document</em> to launch the native iOS VisionKit document camera with automatic edge detection and perspective correction, or switch to <em>QR Scan</em> for live camera QR detection.</p>
+      </details>
+      <details>
+        <summary>How do I back up all my local files?</summary>
+        <p>Go to <strong>Settings → Local Storage → Backup ZIP</strong> to export all files stored in your device vault as a single ZIP archive via the iOS share sheet.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p><a href="./index.html">首頁 Home</a> · <a href="./privacy.html">隱私權政策 Privacy Policy</a> · <a href="./terms.html">使用條款 Terms</a></p>
+      <p>&copy; 2026 TapWise.hk. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
